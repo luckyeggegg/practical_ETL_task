@@ -1,0 +1,39 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and logs (do not commit large raw datasets)
+*.csv
+*.csv.bad
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archives
+*.gz
+*.zip
+
+# Optional: exclude local DB sockets, credentials
+*.sqlite
+*.db
+
+# You can remove entries above if you explicitly want to track CSV/data files.
